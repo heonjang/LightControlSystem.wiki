@@ -16,4 +16,4 @@ To make an adjustable grow light, the design will have a number of grow light mo
 |[150 ohms](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0805FT150R/1760641) |Digikey| 1|$0.10 |
 | [NPN transistors](https://www.digikey.com/en/products/detail/onsemi/MMBT2222AM3T5G/2050501) |Digikey|1 |    $0.23|
 | [2.55kΩ resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF1206FT2K55/1759883) |Digikey| 1 |   $0.10 |  
-| **Total**  | $1.09        |
+| **Total**  | ----------- |  ----------- |$1.09        |
