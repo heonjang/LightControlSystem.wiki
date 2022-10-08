@@ -2,6 +2,7 @@
 To make an adjustable grow light, the design will have a number of grow light modules. These are arrays of two LEDs, UVA and RGB, that will be switched on and off accordingly. An npn transistor will act as the switch, the microcontroller output will bias the transistor to either saturation (LEDs on) or cut-off (LEDs off). 
 
 ## Schematic/Board
+
 ![image](https://user-images.githubusercontent.com/55333859/194727645-3c39cd9f-7327-431f-a281-b668c37e546c.png)
 
 ## Components
