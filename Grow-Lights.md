@@ -6,21 +6,21 @@ To make an adjustable grow light, the design will have a number of grow light mo
 ![image](https://user-images.githubusercontent.com/55333859/194923597-a505eb3e-f6ab-4bcd-ba64-3edb7fd6b0fd.png)
 
 ## Components
-The table below summarizes the cost of two grow light module.
+The table below summarizes the list of components for two modules.
 
 | Component      | Vendor | Quantity | Cost (Unit) |
 | ----------- | ----------- |  ----------- |  ----------- |
-| [White LED](https://www.digikey.com/en/products/detail/ams-osram-usa-inc/GW-P9LR35-PM-M2M3-XX57-1-180-R18/9641611) | Digikey| 3     | $1.00 |
-| [36Ω resistor](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/352136RFT/4279934) |Digikey| 3|$0.59|
+| [White LED](https://www.digikey.com/en/products/detail/ams-osram-usa-inc/GW-P9LR35-PM-M2M3-XX57-1-180-R18/9641611) | Digikey|  6    | $1.00 |
+| [12Ω resistor](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/354012RJT/9926985) |Digikey| 2|$0.96|
 | [Dual NPN transistors](https://www.digikey.com/en/products/detail/onsemi/MBT2222ADW1T1G/1477281) (for two modules)|Digikey|1 |    $0.26|
-| [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 1 |   $0.10 |  
-| **Total**  | ----------- |  ----------- |$5.10        |
+| [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 2 |   $0.10 |  
+| **Total**  | ----------- |  ----------- |$8.38        |
 
 Each module is capable of producing 600 lumens of light. Ideally, the prototype will be able to provide sufficient light for as many types of plants possible: low, medium and high light plants. However, due to budget constraints, the prototype might be limited to only low light or medium light plants. The table below evaluates the price required to attain each objective.
 
 |Objective | Lumens Required| Required Number of Modules      | Cost|  
 | ----------- | ----------- |  ----------- |  ----------- | 
-| Low-Light | 538-2690| 3 |  $15.30 | 
+| Low-Light | 538-2690| 4 |  $15.30 | 
 | Mid-Light |8,070| 14 |  $71.40 |
 | High-Light | 10,760 | 18 |  $91.80 | 
 
