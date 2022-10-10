@@ -22,7 +22,7 @@ Each module is capable of producing 600 lumens of light. Ideally, the prototype 
 | ----------- | ----------- |  ----------- |  ----------- | 
 | Low-Light | 538-2690| 4 |  $12.28 | 
 | Mid-Light |8,070| 14 |  $41.27 |
-| High-Light | 10,760 | 18 |  $91.80 | 
+| High-Light | 10,760 | 18 |  $52.52 | 
 
 ## Flow of Design Decisions
 
