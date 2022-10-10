@@ -9,7 +9,7 @@ To make an adjustable grow light, the design will have a number of grow light mo
 | Component      | Vendor | Quantity | Cost (Unit) |
 | ----------- | ----------- |  ----------- |  ----------- |
 | [White](https://www.digikey.com/en/products/detail/ams-osram-usa-inc/GW-P9LR35-PM-M2M3-XX57-1-180-R18/9641611) | Digikey| 3     | $1.00 |
-| [36Ω ](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/352136RFT/4279934) |Digikey| 3|$0.59|
+| [36Ω resistor](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/352136RFT/4279934) |Digikey| 3|$0.59|
 | [NPN transistors](https://www.digikey.com/en/products/detail/onsemi/MMBT2222AM3T5G/2050501) |Digikey|1 |    $0.23|
 | [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 1 |   $0.10 |  
 | **Total**  | ----------- |  ----------- |$5.10        |
