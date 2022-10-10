@@ -16,7 +16,7 @@ The table below summarizes the list of components for two modules.
 | [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 2 |   $0.10 |  
 | **Total**  | ----------- |  ----------- |$8.38        |
 
-Each module is capable of producing 600 lumens of light. Ideally, the prototype will be able to provide sufficient light for as many types of plants possible: low, medium and high light plants. However, due to budget constraints, the prototype might be limited to only low light or medium light plants. The table below evaluates the price required to attain each objective.
+Each module is capable of producing 600 lumens of light. Ideally, the prototype will be able to provide sufficient light for as many types of plants possible: low, medium and high light plants. However, due to budget constraints, the prototype might be limited to only low light or medium light plants. The table below evaluates the price required to attain each objective. Buying components in bulk reduces the total price.
 
 |Objective | Lumens Required| Required Number of Modules      | Cost|  
 | ----------- | ----------- |  ----------- |  ----------- | 
