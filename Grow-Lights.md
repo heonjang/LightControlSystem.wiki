@@ -16,7 +16,7 @@ The table below summarizes the cost of one grow light module.
 | [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 1 |   $0.10 |  
 | **Total**  | ----------- |  ----------- |$5.10        |
 
-Each module is capable of producing 600 lumens of light, 
+Each module is capable of producing 600 lumens of light. Ideally, the prototype will be able to provide sufficient light for as many types of plants possible: low, medium and high light plants. However, due to budget constraints, the prototype might be limited to only low light or medium light plants. The table below evaluates the price required to attain each objective.
 
 |Objective | Lumens Required| Required Number of Modules      | Cost|  
 | ----------- | ----------- |  ----------- |  ----------- | 
