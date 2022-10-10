@@ -3,8 +3,7 @@ To make an adjustable grow light, the design will have a number of grow light mo
 
 ## Schematic/Board
 
-![image](https://user-images.githubusercontent.com/55333859/194787040-25a3772b-0113-4e14-ad52-e91b623a21f5.png)
-
+![image](https://user-images.githubusercontent.com/55333859/194923597-a505eb3e-f6ab-4bcd-ba64-3edb7fd6b0fd.png)
 
 ## Components
 The table below summarizes the cost of two grow light module.
