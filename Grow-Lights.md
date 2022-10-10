@@ -3,7 +3,7 @@ To make an adjustable grow light, the design will have a number of grow light mo
 
 ## Schematic/Board
 
-![image](https://user-images.githubusercontent.com/55333859/194952157-369eac39-cb0a-4812-a0bb-e5524481fc6a.png)
+![image](https://user-images.githubusercontent.com/55333859/194952266-ed065ac7-f623-4efb-ba14-c0706f804d60.png)
 
 ## Components
 The table below summarizes the list of components for two modules.
