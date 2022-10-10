@@ -12,4 +12,4 @@ To make an adjustable grow light, the design will have a number of grow light mo
 | [36Ω ](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/352136RFT/4279934) |Digikey| 3|$0.59|
 | [NPN transistors](https://www.digikey.com/en/products/detail/onsemi/MMBT2222AM3T5G/2050501) |Digikey|1 |    $0.23|
 | [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 1 |   $0.10 |  
-| **Total**  | ----------- |  ----------- |$1.63        |
+| **Total**  | ----------- |  ----------- |$5.10        |
