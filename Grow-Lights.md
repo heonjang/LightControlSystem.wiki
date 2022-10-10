@@ -33,4 +33,4 @@ Some key journal entries to refer to for more information are:
 3. [Light Intensity III](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%209th%20-%20Light%20Intensity%20III.md): consolidates the final design
 4. [Transistors](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%206th%20-%20Transistors.md): describes the switching mechanism
 5. [Optimal Light for Plant Growth](https://github.com/heonjang/LightControlSystem/blob/SungJoo/Sep%2027th.md): identifies different wavelengths of light to aim for
-6. [Final Tweaks and Resulting Design](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%2010th%20-%20Design%20Analysis.md)
+6. [Design Analysis](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%2010th%20-%20Design%20Analysis.md): final tweaks and the resulting design
