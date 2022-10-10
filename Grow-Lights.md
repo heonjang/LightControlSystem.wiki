@@ -20,7 +20,7 @@ Each module is capable of producing 600 lumens of light. Ideally, the prototype 
 
 |Objective | Lumens Required| Required Number of Modules      | Cost|  
 | ----------- | ----------- |  ----------- |  ----------- | 
-| Low-Light | 538-2690| 4 |  $15.30 | 
+| Low-Light | 538-2690| 4 |  $12.28 | 
 | Mid-Light |8,070| 14 |  $71.40 |
 | High-Light | 10,760 | 18 |  $91.80 | 
 
