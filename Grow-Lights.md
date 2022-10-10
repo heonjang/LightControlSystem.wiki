@@ -17,6 +17,7 @@ The table below summarizes the cost of one grow light module.
 | **Total**  | ----------- |  ----------- |$5.10        |
 
 Each module is capable of producing 600 lumens of light, 
+
 |Objective | Lumens Required| Required Number of Modules      | Cost|  
 | ----------- | ----------- |  ----------- |  ----------- | 
 | Low-Light | 538-2690| 3 |  $15.30 | 
