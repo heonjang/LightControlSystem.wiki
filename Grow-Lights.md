@@ -6,6 +6,8 @@ To make an adjustable grow light, the design will have a number of grow light mo
 ![image](https://user-images.githubusercontent.com/55333859/194727645-3c39cd9f-7327-431f-a281-b668c37e546c.png)
 
 ## Components
+The table below summarizes the cost of one grow light module.
+
 | Component      | Vendor | Quantity | Cost (Unit) |
 | ----------- | ----------- |  ----------- |  ----------- |
 | [White](https://www.digikey.com/en/products/detail/ams-osram-usa-inc/GW-P9LR35-PM-M2M3-XX57-1-180-R18/9641611) | Digikey| 3     | $1.00 |
@@ -13,3 +15,10 @@ To make an adjustable grow light, the design will have a number of grow light mo
 | [NPN transistors](https://www.digikey.com/en/products/detail/onsemi/MMBT2222AM3T5G/2050501) |Digikey|1 |    $0.23|
 | [374Ω resistor](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-6ENF3740V/111199)|Digikey| 1 |   $0.10 |  
 | **Total**  | ----------- |  ----------- |$5.10        |
+
+Each module is capable of producing 600 lumens of light, 
+|Objective | Lumens Required| Required Number of Modules      | Cost|  
+| ----------- | ----------- |  ----------- |  ----------- | 
+| Low-Light | 538-2690| 3 |  $15.30 | 
+| Mid-Light |8,070| 14 |  $71.40 |
+| High-Light | 10,760 | 18 |  $91.80 | 
