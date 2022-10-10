@@ -24,3 +24,12 @@ Each module is capable of producing 600 lumens of light. Ideally, the prototype 
 | Low-Light | 538-2690| 3 |  $15.30 | 
 | Mid-Light |8,070| 14 |  $71.40 |
 | High-Light | 10,760 | 18 |  $91.80 | 
+
+## Flow of Design Decisions
+
+Some key journal entries to refer to for more information are:
+1. [Light Intensity](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%202nd%20-%20Light%20Intensity.md): identifies preliminary light intensity objectives
+2. [Light Intensity II](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%208th%20-%20Light%20Intensity%20II.md): identifies light intensity units and previous design flaws
+3. [Light Intensity III](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%209th%20-%20Light%20Intensity%20III.md): Consolidates the final design
+4. [Transistors](https://github.com/heonjang/LightControlSystem/blob/Christelle/October%206th%20-%20Transistors.md): describes the switching mechanism
+5. [Optimal Light for Plant Growth](https://github.com/heonjang/LightControlSystem/blob/SungJoo/Sep%2027th.md): identifies different wavelengths of light to aim for
