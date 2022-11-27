@@ -29,7 +29,8 @@ After soldering connectors, the circuit does not work as expected. The **connect
 
 ## Motor
 
-
+Waiting on Update
 
 ## SW/HW Integration
 
+IDK
